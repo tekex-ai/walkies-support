@@ -2,8 +2,8 @@
 
 Help, bug reports and ideas for **Pup Walkies**, the Garmin Connect IQ watch face where a puppy lives your day with you.
 
-- 🐞 **Found a bug?** [Report it](../../issues/new?template=bug_report.yml)
-- 💡 **Have an idea?** [Suggest it](../../issues/new?template=idea.yml)
+- 🐞 **Found a bug?** [Report it](https://github.com/tekex-ai/walkies-support/issues/new?template=bug_report.yml)
+- 💡 **Have an idea?** [Suggest it](https://github.com/tekex-ai/walkies-support/issues/new?template=idea.yml)
 - ✉️ **Rather not use GitHub?** Email **tekex.ai@gmail.com**
 - 🔒 [Privacy policy](privacy.md)
 
@@ -23,23 +23,23 @@ Walk! Bogie is with you from the start, and every 20,000 steps unlocks the next 
 It's still locked: the list shows how many steps it needs. If you pick a locked dog in the phone app, the face shows Bogie until that dog unlocks.
 
 **What does New dog daily do?**
-Each day a different one of your unlocked dogs keeps you company. It goes through all of them before any comes back, and never shows the same dog two days running. Picking a dog in the list turns it off.
+Each day one of your unlocked dogs keeps you company, in a shuffled order that goes through all of them before any comes back (you need at least two unlocked dogs). Picking a dog in the list turns it off.
 
 **My unlocked dogs are gone.**
-Your step count toward the dogs is kept on the watch with the face. Deleting the face, reinstalling it or moving to another watch starts the count again; updating the face keeps it.
+Your step count toward the dogs is kept on the watch with the face. Deleting the face, reinstalling it or moving to another watch starts the count again; updating the face keeps it. Days you wear another face still count if you switch back within 7 days.
 
 **What is my pup doing?**
 Your pup follows your day:
 - **Sleep:** through your sleep schedule (the bedtime and wake time in your Garmin settings), or 10 pm to 7 am if none is set.
 - **Wake:** a yawn and a stretch in the first hour after your wake time.
-- **Eat:** from 12 to 1 and from 6 to 7.
+- **Eat:** from noon to 1 pm and from 6 to 7 pm.
 - **Sit:** the rest of the time, until your steps get going.
 - **Walk:** once your steps reach half your step goal.
 - **Play:** once you reach your step goal.
 - **Happy:** for a few seconds after you touch and hold your pup (touch watches).
 
 **Why did the background change color?**
-It shows your Body Battery: meadow green at 75 and up, sky blue from 50 to 74, dusk from 25 to 49, and navy night below 25. While you sleep it's always night. If your watch doesn't share Body Battery with watch faces, it stays sky blue.
+It shows your Body Battery: meadow green at 75 and up, sky blue from 50 to 74, dusk from 25 to 49, and navy night below 25. During your sleep schedule it's always night. If your watch doesn't share Body Battery with watch faces, it stays sky blue.
 
 **My pup isn't moving.**
 To save battery, your pup moves for a few seconds each time you raise your wrist or touch and hold it, then rests. In always-on mode the face shows only a dim time.

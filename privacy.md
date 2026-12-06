@@ -7,6 +7,7 @@
 ## What the watch face uses
 To draw the face, Pup Walkies reads data that is already on your Garmin watch:
 - your steps and step goal, to choose what your pup is doing;
+- your daily step totals for the past 7 days, to count your steps toward unlocking the dogs;
 - the bedtime and wake time from your profile, so your pup sleeps when you do;
 - your Body Battery, for the background color;
 - the values you choose for the data pills: heart rate, steps, calories, battery or the number of notifications.
@@ -14,7 +15,7 @@ To draw the face, Pup Walkies reads data that is already on your Garmin watch:
 All of this is processed **on your watch only**. The face has no internet permission, so it can't send anything anywhere.
 
 ## What the watch face saves
-On the watch only, the face saves your settings: the dog you picked, what each data pill shows, and whether the date is shown. Deleting the face from the watch deletes them.
+On the watch only, the face saves your settings (the dog you picked, New dog daily, what each data pill shows, whether the date is shown) and a running total of your steps toward unlocking the dogs, with which new dogs it has already announced. Deleting the face from the watch deletes them.
 
 ## Garmin
 Pup Walkies is made by TekEx.AI ("we", "us"), not by Garmin. Anything you enter in the watch face or send to us goes to TekEx.AI, not to Garmin, and Garmin has no responsibility or liability for it.

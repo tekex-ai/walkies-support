@@ -34,7 +34,7 @@ body:
     id: settings
     attributes:
       label: Your face settings
-      description: The dog, what each data pill shows, date on or off, 12/24 h.
+      description: The dog, New dog daily on or off, what each data pill shows, date on or off, 12/24 h.
   - type: textarea
     id: photo
     attributes:
