@@ -12,10 +12,22 @@ Issues here are **public**. Please don't post personal or health details you'd r
 **Refunds:** Pup Walkies is sold through the Connect IQ Store, and refunds follow the store's return policy: you can return a purchase within 48 hours. If something doesn't work on your watch, email us first: we'd like to fix it.
 
 ## Setting up the face
-- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **Pup Walkies**, then choose **Customize**. Pick your dog (Bogie, Nacho, Puffball, Shibe or Frankie), what each of the four data pills shows, and whether the date is shown.
+- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **Pup Walkies**, then choose **Customize**. Pick your dog (or turn on **New dog daily**), what each of the four data pills shows, and whether the date is shown.
 - **On your phone:** Garmin Connect IQ app → *My Device* → *Pup Walkies* → *Settings*.
 
 ## FAQ
+**How do I unlock the other dogs?**
+Walk! Bogie is with you from the start, and every 20,000 steps unlocks the next dog: Nacho at 20,000, Puffball at 40,000, Shibe at 60,000 and Frankie at 80,000. Steps count from the day you install the face (that day's steps included). When a dog unlocks, it greets you with a **NEW DOG** ribbon the next three times you raise your wrist. The dog list in Customize shows how many steps each locked dog still needs.
+
+**Why can't I pick a dog?**
+It's still locked: the list shows how many steps it needs. If you pick a locked dog in the phone app, the face shows Bogie until that dog unlocks.
+
+**What does New dog daily do?**
+Each day a different one of your unlocked dogs keeps you company. It goes through all of them before any comes back, and never shows the same dog two days running. Picking a dog in the list turns it off.
+
+**My unlocked dogs are gone.**
+Your step count toward the dogs is kept on the watch with the face. Deleting the face, reinstalling it or moving to another watch starts the count again; updating the face keeps it.
+
 **What is my pup doing?**
 Your pup follows your day:
 - **Sleep:** through your sleep schedule (the bedtime and wake time in your Garmin settings), or 10 pm to 7 am if none is set.
@@ -42,7 +54,7 @@ Your watch doesn't share that value with watch faces, or it hasn't measured it y
 It works on touch watches, with the touchscreen on. Hold on the pup itself.
 
 **Can I have more dogs?**
-More dogs are planned for future updates. Updates are free for everyone who bought the face.
+More dogs are planned for future updates, unlocked with steps too. Updates are free for everyone who bought the face.
 
 ## What's new
 See the [changelog](CHANGELOG.md).
