@@ -1,0 +1,42 @@
+name: Bug report
+description: Something on the watch face isn't working right
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping! This report is **public**, so leave out anything personal."
+  - type: input
+    id: watch
+    attributes:
+      label: Watch model
+      placeholder: "e.g. fēnix 8 47mm, Forerunner 970, Venu 3"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: App version and watch software version
+      description: "App version: Connect IQ phone app → My Device → Pup Walkies. Watch software: Settings → System → About on the watch."
+      placeholder: "e.g. app 1.0.0, watch 21.18"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: "1. Pick Nacho in Customize\n2. Raise the wrist\n3. ..."
+  - type: textarea
+    id: settings
+    attributes:
+      label: Your face settings
+      description: The dog, what each data pill shows, date on or off, 12/24 h.
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo or screenshot
+      description: Drag in a photo of the watch if it helps. Issues are public, so crop out or cover personal values (heart rate, Body Battery, steps).

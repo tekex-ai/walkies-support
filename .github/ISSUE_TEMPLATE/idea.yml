@@ -1,0 +1,19 @@
+name: Idea or feature request
+description: Suggest something new for Pup Walkies
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like the face to do? A dog you'd like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+  - type: input
+    id: watch
+    attributes:
+      label: Your watch model (optional)
