@@ -23,7 +23,7 @@ Walk! Bogie is with you from the start, and every 20,000 steps unlocks the next 
 It's still locked: the list shows how many steps it needs. If you pick a locked dog in the phone app, the face shows Bogie until that dog unlocks.
 
 **What does New dog daily do?**
-Each day one of your unlocked dogs keeps you company, in a shuffled order that goes through all of them before any comes back (you need at least two unlocked dogs). Picking a dog in the list turns it off.
+Each day one of your unlocked dogs keeps you company, in a shuffled order that goes through all of them before any comes back (you need at least two unlocked dogs); a dog you unlock joins it the next day. Picking a dog in the list turns it off.
 
 **My unlocked dogs are gone.**
 Your step count toward the dogs is kept on the watch with the face. Deleting the face, reinstalling it or moving to another watch starts the count again; updating the face keeps it. Days you wear another face still count if you switch back within 7 days.
