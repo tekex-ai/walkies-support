@@ -1,11 +1,11 @@
-# Privacy policy: Bogie's Walkies
+# Privacy policy: Bogie's Day Out
 
 *Effective: December 5, 2026*
 
 **In short: the watch face doesn't collect, send or sell any of your data.**
 
 ## What the watch face uses
-To draw the face, Bogie's Walkies reads data that is already on your Garmin watch:
+To draw the face, Bogie's Day Out reads data that is already on your Garmin watch:
 - your steps and step goal, to choose what your pup is doing;
 - your daily step totals for the past 7 days, to count your steps toward unlocking the dogs;
 - the bedtime and wake time from your profile, so your pup sleeps when you do;
@@ -18,7 +18,7 @@ All of this is processed **on your watch only**. The face has no internet permis
 On the watch only, the face saves your settings (the dog you picked, New dog daily, what each data pill shows, whether the date is shown) and a running total of your steps toward unlocking the dogs, with which new dogs it has already announced. Deleting the face from the watch deletes them.
 
 ## Garmin
-Bogie's Walkies is made by TekEx.AI ("we", "us"), not by Garmin. Anything you enter in the watch face or send to us goes to TekEx.AI, not to Garmin, and Garmin has no responsibility or liability for it.
+Bogie's Day Out is made by TekEx.AI ("we", "us"), not by Garmin. Anything you enter in the watch face or send to us goes to TekEx.AI, not to Garmin, and Garmin has no responsibility or liability for it.
 
 Downloads, purchases and app crash reports go through Garmin's Connect IQ store and are covered by [Garmin's privacy policy](https://www.garmin.com/privacy/). Crash reports from Garmin show the developer only technical details (watch model, app version, where the app stopped), not who you are.
 

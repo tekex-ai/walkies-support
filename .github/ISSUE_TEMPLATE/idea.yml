@@ -1,5 +1,5 @@
 name: Idea or feature request
-description: Suggest something new for Bogie's Walkies
+description: Suggest something new for Bogie's Day Out
 labels: ["idea"]
 body:
   - type: textarea

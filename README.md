@@ -1,6 +1,6 @@
-# Bogie's Walkies support
+# Bogie's Day Out support
 
-Help, bug reports and ideas for **Bogie's Walkies**, the Garmin Connect IQ watch face where a puppy lives your day with you.
+Help, bug reports and ideas for **Bogie's Day Out** (formerly Bogie's Walkies), the Garmin Connect IQ watch face where a puppy lives your day with you.
 
 - 🐞 **Found a bug?** [Report it](https://github.com/tekex-ai/walkies-support/issues/new?template=bug_report.yml)
 - 💡 **Have an idea?** [Suggest it](https://github.com/tekex-ai/walkies-support/issues/new?template=idea.yml)
@@ -9,11 +9,11 @@ Help, bug reports and ideas for **Bogie's Walkies**, the Garmin Connect IQ watch
 
 Issues here are **public**. Please don't post personal or health details you'd rather keep private; email them instead. We read every message and usually reply within a few days.
 
-**Refunds:** Bogie's Walkies is sold through the Connect IQ Store, and refunds follow the store's return policy: you can return a purchase within 48 hours. If something doesn't work on your watch, email us first: we'd like to fix it.
+**Refunds:** Bogie's Day Out is sold through the Connect IQ Store, and refunds follow the store's return policy: you can return a purchase within 48 hours. If something doesn't work on your watch, email us first: we'd like to fix it.
 
 ## Setting up the face
-- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **Bogie's Walkies**, then choose **Customize**. Pick your dog (or turn on **New dog daily**), what each of the four data pills shows, and whether the date is shown.
-- **On your phone:** Garmin Connect IQ app → *My Device* → *Bogie's Walkies* → *Settings*.
+- **On the watch:** open the watch face menu (on most watches, hold the menu button and choose **Watch Face**), select **Bogie's Day Out**, then choose **Customize**. Pick your dog (or turn on **New dog daily**), what each of the four data pills shows, and whether the date is shown.
+- **On your phone:** Garmin Connect IQ app → *My Device* → *Bogie's Day Out* → *Settings*.
 
 ## FAQ
 **How do I unlock the other dogs?**
